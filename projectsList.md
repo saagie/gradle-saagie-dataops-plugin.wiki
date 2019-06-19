@@ -25,7 +25,7 @@ saagie {
 }
 ```
 
-### Examples
+### Configuration Examples
 ```
 saagie {
     server {
@@ -36,3 +36,26 @@ saagie {
     }
 }
 ```
+
+### Response Payload Example
+
+[
+  {
+    "id" :4,
+    "name" : "Dev",
+    "description" : "Description..",
+    "technologies: ["python","r","docker"]
+  },
+  {
+    "id" :5,
+    "name" : "QA",
+    "description" : "Description..",
+    "technologies: ["python","r","docker"]
+  },
+ {
+    "id" :10,
+    "name" : "prod",
+    "description" : "Description..",
+    "technologies: ["python","r","docker"]
+  }
+]
