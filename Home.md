@@ -8,7 +8,7 @@ using Gradle, with Saagie.
 * [Setup](Installation#configuration)
 
 ### II. Tasks
-* [Lists all projects on the platform](projectsList)                   
+* [Lists all projects on the environment](projectsList)                   
 * [Lists all jobs on the project](projectsListJobs)
 * [Creates a new job in a project](projectsCreateJob)
 * [Updates an existing job](projectsUpdateJob)
