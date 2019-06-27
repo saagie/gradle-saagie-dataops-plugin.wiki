@@ -1,4 +1,4 @@
-# List Job
+# List Jobs
 
 This task allows you to list all jobs of a project.
 
