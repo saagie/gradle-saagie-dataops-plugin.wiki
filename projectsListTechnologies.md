@@ -25,11 +25,6 @@ saagie {
     - The id of the project.
     - type: **string**
 
-The name of the job that will be created.
-type: string
-default: Generic Job Name
-
-
 ### Configuration Examples
 ```
 saagie {
