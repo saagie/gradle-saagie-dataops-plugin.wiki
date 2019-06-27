@@ -119,41 +119,6 @@ saagie {
 ### Examples
 
 #### Python
-```
-saagie {
-    server {...}
-
-    project {
-      id = <project_uid> 
-    }
-
-    job {
-          name = <job_name>
-          description = <job_description>
-          category = <job_category>
-          technology = <technology_uid>
-          isScheduled = <scheduled_true_false>
-          cronScheduling = <cron_string>
-          alerting {
-            emails= [<email1>,<email2>,...]
-            statusList= [<status1>,<status2>,...]
-          }
-        }
-     
-    jobVersion {
-      commandLine= <command_line>
-      dockerInfo {
-          image = <image_name/url>
-          login = <registry_login>
-          password = <registry_password>
-      }
-      releaseNote = <release_note>
-      runtimeVersion = <technology_runtime _version>
-      packageInfo {
-        name= <archive_name>
-      }
-    }
-}
 ```saagie {
     server {...}
 
@@ -179,5 +144,3 @@ saagie {
     }
 }
 ```
-
-
