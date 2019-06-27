@@ -104,15 +104,15 @@ saagie {
     - version of the technology to use
     - type: **string**
 
-* ** dockerInfo / Image**
+* **dockerInfo / Image**
     - image name/url image of the docker image
     - type: **string**
 
-* ** dockerInfo / login**
+* **dockerInfo / login**
     - login of the docker registry
     - type: **string**
 
-* ** dockerInfo / password**
+* **dockerInfo / password**
     - password of the docker registry
     - type: **string**
 
