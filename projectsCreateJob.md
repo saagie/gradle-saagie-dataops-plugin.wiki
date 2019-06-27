@@ -55,7 +55,7 @@ saagie {
     - The name of the job that will be created.
     - type: **string**
 
-* **technology ** *(mandatory)*
+* **technology** *(mandatory)*
     - technology uid of the job to be created.
     - type: **string**
 
@@ -92,7 +92,7 @@ saagie {
     - Job's release note.
     - type: **string**
 
-* **packageInfo / name **
+* **packageInfo / name**
     - The archive file name. If ```target``` property is set, it will be used as path to this archive.
     - type: **string**
 
