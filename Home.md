@@ -10,6 +10,7 @@ using Gradle, with Saagie.
 ### II. Tasks
 * [Lists all projects on the environment](projectsList)                   
 * [Lists all jobs on the project](projectsListJobs)
+* [Lists all technologies on the project](projectsListTechnologies)
 * [Creates a new job in a project](projectsCreateJob)
 * [Updates an existing job](projectsUpdateJob)
 
