@@ -144,3 +144,12 @@ saagie {
     }
 }
 ```
+
+### Response Payload Example
+```
+{
+ "job" {
+    "id" : "500c0ac9-3d87-413d-b563-d2c06c0d9524"
+  }
+}
+```
