@@ -12,7 +12,7 @@ The configuration job allows to run job.
 
 Once your ```saagie``` object is available on your project with the ```server``` correctly set up,
 you need to fill the jobs list with ids of the ones to be run.
-```
+
 ```
 saagie {
     server {...}
