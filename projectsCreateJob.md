@@ -11,7 +11,7 @@ The configuration job allows to create a job.
 #### Configuration object
 
 Once your ```saagie``` object is available on your project with the ```server``` correctly set up,
-you need to fill the jobs list which will be created.
+you need to fill the job which will be created.
 ```
 saagie {
     server {...}
