@@ -13,6 +13,7 @@ using Gradle, with Saagie.
 * [Lists all technologies of a project](projectsListTechnologies)
 * [Creates a new job in a project](projectsCreateJob)
 * [Updates an existing job](projectsUpdateJob)
+* [Run an existing job](projectsRunJob)
 
 ### III. Miscellaneous
 * [Packaging](Packaging)
