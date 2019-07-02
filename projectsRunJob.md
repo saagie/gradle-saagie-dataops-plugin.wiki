@@ -24,12 +24,9 @@ saagie {
     job {
           id = <job_uid>
         }
-
 }
 ```
-```
 
-You can start any type of job on the platform.
 
 #### Properties explanation
 
