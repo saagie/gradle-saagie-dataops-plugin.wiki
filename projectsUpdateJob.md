@@ -121,19 +121,12 @@ saagie {
 
     job {
           id= "500c0ac9-3d87-413d-b563-d2c06c0d9524"
-          name = "My Job"
-          description = "my description
-          category = "Processing"
-          technology = "13522063-c18b-4ecd-b61f-3bae1e0ad93c"
-          isScheduled = false
         }
      
     jobVersion {
       commandLine= "python {file} arg1 arg2"
-      releaseNote = <release_note>
-      runtimeVersion = "2.7"
       packageInfo {
-        name= "example.py"
+        name= "example2.py"
       }
     }
 }
