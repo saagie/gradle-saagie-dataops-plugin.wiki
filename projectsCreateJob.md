@@ -93,7 +93,7 @@ saagie {
     - type: **string**
 
 * **packageInfo / name**
-    - The archive file name. If ```target``` property is set, it will be used as path to this archive.
+    - The package file name. It will be used as path to upload this package.
     - type: **string**
 
 * **commandLine**
