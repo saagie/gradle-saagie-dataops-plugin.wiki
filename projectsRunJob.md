@@ -52,6 +52,9 @@ saagie {
 ```
 
 ### Response Payload Example
+
+It returns the id of the job instance.
+
 ```
 {
  "runJob": {
