@@ -14,6 +14,7 @@ using Gradle, with Saagie.
 * [Creates a new job in a project](projectsCreateJob)
 * [Updates an existing job](projectsUpdateJob)
 * [Run an existing job](projectsRunJob)
+* [Get job instance status](projectsGetJobInstanceStatus)
 
 ### III. Miscellaneous
 * [Packaging](Packaging)
