@@ -15,6 +15,11 @@ using Gradle, with Saagie.
 * [Updates an existing job](projectsUpdateJob)
 * [Run an existing job](projectsRunJob)
 * [Get job instance status](projectsGetJobInstanceStatus)
+* [Creates a new pipeline in a project](projectsCreatePipeline)
+* [Updates an existing pipeline](projectsUpdatePipeline)
+* [Run an existing pipeline](projectsRunPipeline)
+* [Get pipeline instance status](projectsGetPipelineInstanceStatus)
+
 
 ### III. Miscellaneous
 * [Packaging](Packaging)
