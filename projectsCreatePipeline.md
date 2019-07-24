@@ -1,0 +1,111 @@
+# Create Pipeline
+
+This task allows you to create a new pipeline in the project
+
+The task can be launched with the command ```gradle projectsCreatePipeline```.
+
+### Configuration
+
+The configuration object pipeline allows to create a pipeline in the project.
+
+#### Configuration object
+
+Once your ```saagie``` object is available on your project with the ```server``` correctly set up,
+you need to fill the pipeline which will be created.
+```
+saagie {
+    server {...}
+
+    project {
+      id = <project_uid> 
+    }
+
+    pipeline {
+          name = <pipeline_name>
+          description = <pipeline_description>
+          isScheduled = <scheduled_true_false>
+          cronScheduling = <cron_string>
+          alerting {
+            emails= [<email1>,<email2>,...]
+            statusList= [<status1>,<status2>,...]
+          }
+        }
+     
+    pipelineVersion {
+      releaseNote = <release_note>
+      jobs = <List of Job ID 's in sequence to be executed in the pipeline>
+    }
+}
+```
+
+#### Properties explanation
+
+* **name** *(mandatory)*
+    - The name of the pipeline that will be created.
+    - type: **string**
+
+
+* **description**
+    - Pipeline's description.
+    - type: **string**
+
+* **isScheduled**
+    - enable/disable scheduling on a pipeline
+    - type: **boolean**
+    - default: false
+
+* **cronScheduling** *(mandatory if isScheduled is true)*
+    - cron string for scheduling
+    - type: **string**
+
+* **alerting / emails** 
+    - array of emails to be notified
+    - type: **array of string**
+    - accepted values: REQUESTED, QUEUED, RUNNING, FAILED, KILLED, KILLING, SUCCEEDED
+
+* **alerting / statusList** 
+    - Array of status to be notified
+    - type: **array of string**
+    - accepted values: REQUESTED, QUEUED, RUNNING, FAILED, KILLED, KILLING, SUCCEEDED 
+
+* **releaseNote**
+    - Pipeline's release note.
+    - type: **string**
+
+* **jobs**
+    - List of job ID's that constitute the pipeline. The execution order is sequential in the order of sequence of jobs ID's provided in the list. 
+    - type: **array of string**
+
+
+
+### Examples
+
+#### Python
+```saagie {
+    server {...}
+
+    project {
+      id = "e1a67e39-ede6-4845-85b7-9bc683cc928d" 
+    }
+
+    pipeline {
+          name = "My Pipeline"
+          description = "my description
+          isScheduled = false
+        }
+     
+    pipelineVersion {
+      releaseNote = <release_note>
+      jobs = [ "z1r63e49-ede6-4845-85b7-9bc683cc928d", "34fdr4t4-ede6-4845-85b7-tr34df67bgqw" ]
+    }
+}
+```
+
+### Response Payload Example
+```
+{
+ "pipeline": {
+    "id" : "450c0ac9-3d87-413d-b563-d2c06c0d9524"
+  }
+}
+```
