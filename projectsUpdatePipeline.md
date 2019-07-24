@@ -21,7 +21,7 @@ saagie {
     }
 
     pipeline {
-          id = <pipeline ID>
+          id = <pipeline_uid>
           name = <pipeline_name>
           description = <pipeline_description>
           isScheduled = <scheduled_true_false>
@@ -41,7 +41,9 @@ saagie {
 
 #### Properties explanation
 
-
+* **id** *(mandatory)*
+    - The unique id of the pipeline that will be updated.
+    - type: **string**
 
 * **name** 
     - The name of the pipeline that will be created.
@@ -101,14 +103,5 @@ saagie {
       releaseNote = <release_note>
       jobs = [ "z1r63e49-ede6-4845-85b7-9bc683cc928d", "34fdr4t4-ede6-4845-85b7-tr34df67bgqw" ]
     }
-}
-```
-
-### Response Payload Example
-```
-{
- "pipeline": {
-    "id" : "450c0ac9-3d87-413d-b563-d2c06c0d9524"
-  }
 }
 ```
