@@ -56,5 +56,7 @@ saagie {
 It returns back status.
 
 ```
-
+{
+ "status": "success"
+}
 ```
