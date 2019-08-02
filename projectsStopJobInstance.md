@@ -57,9 +57,6 @@ It returns the id of the job instance.
 
 ```
 {
- "stopJob": {
-    "id" : "a50cce6b-052d-42bc-bbf0-076df07a9a04",
-    "status" : "success"
-  }
+ "status": "success"
 }
 ```
