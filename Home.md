@@ -19,6 +19,12 @@ using Gradle, with Saagie.
 * [Update an existing pipeline](projectsUpdatePipeline)
 * [Run an existing pipeline](projectsRunPipeline)
 * [Get pipeline instance status](projectsGetPipelineInstanceStatus)
+* [Export a Job](projectsExportJob)
+* [Import a Job](projectsImportJob)
+* [Export a Pipeline](projectsExportPipeline)
+* [Import a Pipeline](projectsImportPipeline)
+
+
 
 
 ### III. Miscellaneous
