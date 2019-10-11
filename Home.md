@@ -8,6 +8,7 @@ using Gradle, with Saagie.
 * [Setup](Installation#configuration)
 
 ### II. Tasks
+* [Lists all environments](platformList)
 * [Lists all projects of an environment](projectsList)                   
 * [Lists all jobs of a project](projectsListJobs)
 * [Lists all technologies of a project](projectsListTechnologies)
