@@ -24,6 +24,8 @@ using Gradle, with Saagie.
 * [Archive an existing job](projectsArchiveJob)
 * [Stop an existing pipeline instance](projectsStopPipelineInstance)
 * [Delete an existing pipeline](projectsDeletePipeline)
+* [Lists all Pipelines of a project](projectsListPipelines)
+
 
 
 
