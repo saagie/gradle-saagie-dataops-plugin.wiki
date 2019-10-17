@@ -1,0 +1,57 @@
+# List Pipelines
+
+This task allows you to list all pipelines of a project.
+
+The task can be launched with the command ```gradle projectsListPipelines```.
+
+### Configuration
+
+#### Configuration object
+
+Once your ```saagie``` object is available on your project with the ```server``` correctly set up,
+you are ready to go.
+```
+saagie {
+    server {...}
+    project {
+      id = '...' 
+    }
+    ...
+}
+```
+
+#### Properties explanation
+* **id** *(mandatory)*
+    - The id of the project.
+    - type: **string**
+
+### Configuration Examples
+```
+saagie {
+    server {
+        url = https://saagie-beta.prod.saagie.io/
+        login = 'my-login'
+        password = 'my-password'
+        environment = 4
+    }
+    project {
+      id = 'e1a67e39-ede6-4845-85b7-9bc683cc928d' 
+    }
+}
+```
+
+### Response Payload Example
+```
+[
+  {
+    "id" : 5d0b75ad-ecbf-4699-b2ca-7b8a5983a8e8,
+    "name" : "My First Pipeline",
+    "description" : "First Hello pipeline..",
+  },
+ {
+    "id" : d87950fc-9b7f-47e3-8a95-3db4529110ee,
+    "name" : "My Second Pipeline",
+    "description" : "Description..",
+  }
+]
+```
