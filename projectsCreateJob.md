@@ -81,7 +81,6 @@ saagie {
 * **alerting / emails** 
     - array of emails to be notified
     - type: **array of string**
-    - accepted values: REQUESTED, QUEUED, RUNNING, FAILED, KILLED, KILLING, SUCCEEDED
 
 * **alerting / statusList** 
     - Array of status to be notified
