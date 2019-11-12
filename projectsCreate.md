@@ -34,15 +34,21 @@ saagie {
     - The name of the job that will be created.
     - type: **string**
 
-* **technology** *(mandatory)*
-    - technology uid of the job to be created.
+* **description** *(optional)*
+    - The description of the project that will be created.
     - type: **string**
 
-* **category** *(mandatory)*
-    - The category where the job will be.
+* **technologyByCategory** *(mandatory)*
+      List of 
+    - category: 
+    - The category for the processing.
     - type: **string**
     - default: Processing
     - accepted values: "Extraction, "Processing", "Smart App"
+
+    - technology uid List.
+
+* **category** *(mandatory)*
 
 * **description**
     - Job's description.
