@@ -46,7 +46,7 @@ saagie {
           - default: Processing
           - accepted values: "Extraction, "Processing", "Smart App"
 
-    - **technology uid ** List.
+    - **technology_uid** List.
 
 
 ### Examples
