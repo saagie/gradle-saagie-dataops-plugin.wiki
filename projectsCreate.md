@@ -40,65 +40,14 @@ saagie {
 
 * **technologyByCategory** *(mandatory)*
       List of 
-    - category: 
-    - The category for the processing.
-    - type: **string**
-    - default: Processing
-    - accepted values: "Extraction, "Processing", "Smart App"
+    - **category**: 
+          - The category for the processing.
+          - type : **string**
+          - default: Processing
+          - accepted values: "Extraction, "Processing", "Smart App"
 
-    - technology uid List.
+    - **technology uid ** List.
 
-* **category** *(mandatory)*
-
-* **description**
-    - Job's description.
-    - type: **string**
-
-* **isScheduled**
-    - enable/disable scheduling on a job
-    - type: **boolean**
-    - default: false
-
-* **cronScheduling** *(mandatory if isScheduled is true)*
-    - cron string for scheduling
-    - type: **string**
-
-* **alerting / emails** 
-    - array of emails to be notified
-    - type: **array of string**
-
-* **alerting / statusList** 
-    - Array of status to be notified
-    - type: **array of string**
-    - accepted values: REQUESTED, QUEUED, RUNNING, FAILED, KILLED, KILLING, SUCCEEDED 
-
-* **releaseNote**
-    - Job's release note.
-    - type: **string**
-
-* **packageInfo / name**
-    - The package file name. It will be used as path to upload this package.
-    - type: **string**
-
-* **commandLine**
-    - commandLine to launch the job
-    - type: **string**
-
-* **runtimeVersion** *(mandatory)*
-    - version of the technology to use
-    - type: **string**
-
-* **dockerInfo / Image**
-    - image name/url image of the docker image
-    - type: **string**
-
-* **dockerInfo / login**
-    - login of the docker registry
-    - type: **string**
-
-* **dockerInfo / password**
-    - password of the docker registry
-    - type: **string**
 
 ### Examples
 
