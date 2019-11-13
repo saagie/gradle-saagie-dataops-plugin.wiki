@@ -20,9 +20,14 @@ saagie {
           name = <project_name>
           description = <project_description>
           technologyByCategory = [ {
-            category= <>
-            statusList= [<status1>,<status2>,...]
-          } ]
+            category= <Category for Processing>
+            technologyid = [<technology_id>,<technology_id>,<technology_id>]
+          },
+          {
+            category= <Category for Processing>
+            technologyid = [<technology_id>,<technology_id>,<technology_id>]
+          }
+          ]
         }
     
 }
@@ -38,7 +43,7 @@ saagie {
     - The description of the project that will be created.
     - type: **string**
 
-* **technologyByCategory** *(mandatory)*
+* **technologybycategory** *(mandatory)*
       List of 
     - **category**: 
           - The category for the processing.
@@ -46,35 +51,41 @@ saagie {
           - default: Processing
           - accepted values: "Extraction, "Processing", "Smart App"
 
-    - **technology_uid** List.
+    - **technologyid** List of technologies
 
+* **authorizedgroups** *(mandatory)*
+       List of 
+    - **id**: 
+          - ID of the group to grant access to this project
+          - type : **string**
+    - **role**: 
+          - The access level type.
+          - type : **string**
+          - default: ROLE_PROJECT_VIEWER
+          - accepted values: "ROLE_PROJECT_VIEWER, "ROLE_PROJECT_EDITOR", "ROLE_PROJECT_MANAGER"
+         
 
 ### Examples
 
-#### Python
+####
 ```saagie {
     server {...}
 
-    project {
-      id = "e1a67e39-ede6-4845-85b7-9bc683cc928d" 
-    }
-
-    job {
-          name = "My Job"
-          description = "my description
-          category = "Processing"
-          technology = "13522063-c18b-4ecd-b61f-3bae1e0ad93c"
-          isScheduled = false
-        }
-     
-   
+    project {  
+          name = "My Job",
+          description = "my description",
+          category = "Processing",
+          technologybycategory {
+              [ { category = 'Extraction', technologyid=['e1a67e39-ede6-4845-85b7-9bc683cc928d',"7ed4289a-230b-4258-b586-d5466fcd4ec5"]}]
+        },
+          authorizedgroups { [ { id = 'ac10a951-76bb-4493-8435-aba45b8bcf30', role='ROLE_PROJECT_VIEWER'} ] }        
 }
 ```
 
 ### Response Payload Example
 ```
 {
- "job": {
+ "project": {
     "id" : "500c0ac9-3d87-413d-b563-d2c06c0d9524"
   }
 }
