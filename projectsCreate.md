@@ -51,7 +51,7 @@ saagie {
           - default: Processing
           - accepted values: "Extraction, "Processing", "Smart App"
 
-    - **technologyid** List of technologies. This can be retrieved using gradle task [technologyList](https://github.com/saagie/gradle-saagie-dataops-plugin/wiki/techologyList).  
+    - **technologyid** List of technologies. This can be retrieved using gradle task [technologyList](https://github.com/saagie/gradle-saagie-dataops-plugin/wiki/technologyList).  
 
 * **authorizedgroups** *(mandatory)*
        List of 
