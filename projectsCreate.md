@@ -51,12 +51,12 @@ saagie {
           - default: Processing
           - accepted values: "Extraction, "Processing", "Smart App"
 
-    - **technologyid** List of technologies. This can be retrieved using gradle task [technologyList](gradle-saagie-dataops-plugin/wiki/technologyList).  
+    - **technologyid** List of technologies. This can be retrieved using gradle task [technologyList](https://github.com/saagie/gradle-saagie-dataops-plugin/wiki/techologyList).  
 
 * **authorizedgroups** *(mandatory)*
        List of 
     - **id**: 
-          - ID of the group to grant access to this project. Group ID can be retrieved using gradle task [groupList](gradle-saagie-dataops-plugin/wiki/groupList)
+          - ID of the group to grant access to this project. Group ID can be retrieved using gradle task [groupList](https://github.com/saagie/gradle-saagie-dataops-plugin/wiki/groupList)
           - type : **string**
     - **role**: 
           - The access level type.
