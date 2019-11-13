@@ -28,8 +28,8 @@ saagie {
             technologyid = [<technology_id>,<technology_id>,<technology_id>]
           }
           ]
-        }
-    
+        },
+        authorizedgroups = [ { id='group id ', role = 'type of Authroization role'} ]
 }
 ```
 
@@ -75,10 +75,10 @@ saagie {
           name = "My Job",
           description = "my description",
           category = "Processing",
-          technologybycategory {
+          technologybycategory = {
               [ { category = 'Extraction', technologyid=['e1a67e39-ede6-4845-85b7-9bc683cc928d',"7ed4289a-230b-4258-b586-d5466fcd4ec5"]}]
         },
-          authorizedgroups { [ { id = 'ac10a951-76bb-4493-8435-aba45b8bcf30', role='ROLE_PROJECT_VIEWER'} ] }        
+          authorizedgroups = { [ { id = 'ac10a951-76bb-4493-8435-aba45b8bcf30', role='ROLE_PROJECT_VIEWER'} ] }        
 }
 ```
 
