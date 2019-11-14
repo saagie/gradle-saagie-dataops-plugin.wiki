@@ -93,7 +93,10 @@ saagie {
     - commandLine to launch the job
     - type: **string**
 
-* **runtimeVersion** *(optional)*
+* **runtimeVersion** *(mandatory)*
+
+Mandatory even if no change.
+
     - version of the technology to use
     - type: **string**
 
