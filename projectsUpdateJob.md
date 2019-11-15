@@ -93,10 +93,7 @@ saagie {
     - commandLine to launch the job
     - type: **string**
 
-* **runtimeVersion** *(mandatory)*
-
-Mandatory even if no change.
-
+* **runtimeVersion** *(optional)*
     - version of the technology to use
     - type: **string**
 
@@ -111,6 +108,8 @@ Mandatory even if no change.
 * **dockerInfo / password** *(optional)*
     - password of the docker registry
     - type: **string**
+
+**Note** : for the jobVersion part you need to put all field you put on the job creation. Example : for python you need commandLine, runtimeVersion and package.
 
 ### Examples
 
