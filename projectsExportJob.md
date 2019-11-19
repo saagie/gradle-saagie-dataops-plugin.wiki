@@ -92,3 +92,5 @@ This task would generate a zip file that has the following structure
          - package
             dump of the archive files eg: For Python Job its python scripts or the zip file that was uploaded. 
 ```
+
+In the future we can expand this to support export of more than 1 job or pipeline.
