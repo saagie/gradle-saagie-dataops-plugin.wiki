@@ -23,6 +23,16 @@ saagie {
     import {
           import_file = <File Name with full path>          
     }
+    jobOverride{
+          isScheduled = <scheduled_true_false>
+          cronScheduling = <cron_string>
+          alerting {
+            emails= [<email1>,<email2>,...]
+            statusList= [<status1>,<status2>,...]
+          }
+    
+     }
+
 }
 ```
 
@@ -36,6 +46,12 @@ saagie {
 * **import_file** *(mandatory)*
     - The file path to import
     - type: **string**
+
+* **jobOverride** (optional)
+   - Provides an ability to override values thats in export. This provides a flexible option to set environment specific values.  The values thats currently supported are isScheduled,cronScheduling, alerting.
+
+
+
 
 ### Examples
 
