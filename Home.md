@@ -15,7 +15,7 @@ using Gradle, with Saagie.
 * [Lists all jobs of a project](projectsListJobs)
 * [Lists all technologies of a project](projectsListTechnologies)
 * [Create a new project](projectsCreate)
-* [Update a project](projectsUpdate)
+* [Update a existing project](projectsUpdate)
 * [Delete a project](projectsDelete)
 * [Create a new job in a project](projectsCreateJob)
 * [Update an existing job](projectsUpdateJob)
