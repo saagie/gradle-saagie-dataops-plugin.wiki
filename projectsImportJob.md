@@ -1,0 +1,68 @@
+# Import job
+
+This task allows you to import an job using the artifacts generated from Export Job. 
+
+The task can be launched with the command ```gradle projectsImportJob```.
+
+### Configuration
+
+The configuration job allows to import job.
+
+#### Configuration object
+
+Once your ```saagie``` object is available on your project with the ```server``` correctly set up,
+you need to fill the jobs list with ids of the ones to be run.
+
+```
+saagie {
+    server {...}
+
+    project {
+      id = <project_uid> 
+    }
+    import {
+          import_file = <File Name with full path>          
+    }
+}
+```
+
+
+#### Properties explanation
+
+* **id** *(mandatory)*
+    - The unique id of the job that will be updated.
+    - type: **string**
+
+* **import_file** *(mandatory)*
+    - The file path to import
+    - type: **string**
+
+### Examples
+
+#### Starting one job
+```
+saagie {
+    server {...}
+
+    project {
+      id = "e1a67e39-ede6-4845-85b7-9bc683cc928d" 
+    }
+
+   
+    import {
+          import_file = "/home/saagie/export/MyAnalyticsJob_V1.0.zip"
+                    
+    }
+}
+```
+
+### Response Payload Example
+
+It returns back status.
+
+```
+{
+ "status": "success"
+ "id": ""
+}
+```
