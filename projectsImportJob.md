@@ -82,3 +82,18 @@ It returns back status.
  "id": "f1a67z39-ft98-4845-92b7-9dc683cc928g"
 }
 ```
+
+
+
+### Implementation Details
+
+The output of the export would contain the file with the following format
+```
+<Root_Folder>
+  -Job
+    -<UUID of Job>
+         job.json - Contains the full definition of the job from the export. The json format is exactly the same as that used to create the job. 
+         - package
+            dump of the archive files eg: For Python Job its python scripts or the zip file that was uploaded. 
+```
+The import job would read the job.json and if jobOverride is provided then only over ride those values and import using the gradle task projectsCreateJob. 
