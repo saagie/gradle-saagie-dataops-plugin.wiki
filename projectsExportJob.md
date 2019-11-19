@@ -78,3 +78,16 @@ It returns back status.
  "exportfile": "/home/saagie/export/MyAnalyticsJob_V1.0.zip"
 }
 ```
+
+
+
+### Implementation Details 
+This task would generate a zip file that has the following structure 
+
+
+<Root_Folder>
+  -Job
+    -<UUID of Job>
+         job.json - Contains the full definition of the job from the export. The json format is exactly the same as that used to create the job. 
+         - package
+            dump of the archive files eg: For Python Job its python scripts or the zip file that was uploaded. 
