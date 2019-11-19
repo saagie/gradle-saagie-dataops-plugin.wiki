@@ -24,6 +24,10 @@ saagie {
     job {
           id = <job_uid>
         }
+    export {
+          export_file_path = <path to store the exported artifact>
+          overwrite= <if a previous file exists overwrite true | false>          
+    }
 }
 ```
 
@@ -33,6 +37,15 @@ saagie {
 * **id** *(mandatory)*
     - The unique id of the job that will be updated.
     - type: **string**
+
+* **export_file_path** *(mandatory)*
+    - The file path to store the exported artifact
+    - type: **string**
+
+* **overwrite** *(optional)*
+    - if a previous version of file exists, overwrite the file. 
+    - type: **boolean** ( true | false)
+    - default: false 
 
 ### Examples
 
