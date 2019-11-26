@@ -12,12 +12,15 @@ Once your ```saagie``` object is available on your project with the ```server```
 you are ready to go.
 ```
 saagie {
-    server {...}
+    server {
+        url = <platform_url>
+        login = <login>
+        password = <password>
+        jwt = true
+    }
 }
 ```
-
-#### Properties explanation
-
+jwt is mandatory and must be set to true for this call.
 
 ### Configuration Examples
 ```
@@ -26,7 +29,7 @@ saagie {
         url = https://saagie-beta.prod.saagie.io/
         login = 'my-login'
         password = 'my-password'
-        environment = 4
+        jwt = true
     }
    
 }
@@ -36,12 +39,10 @@ saagie {
 ```
 [
   {
-     "id":"39510510-7262-459d-83c2-8e5d2e8bbdd8",
      "name":"admingrp"
      
   },
   {
-    "id":"a8a76a2a-f6cc-4271-aeea-445d06aa3396",
     "name":"opsgrp"
   }
 ]
