@@ -28,8 +28,10 @@ saagie {
             technologyid = [<technology_id>,<technology_id>,<technology_id>]
           }
           ]
-        },
-        authorizedgroups = [ { id='group id ', role = 'type of Authroization role'} ]
+        authorizedGroups = [ {
+           id='group id '
+           role = 'type of Authroization role'
+        } ]
 }
 ```
 
@@ -43,7 +45,7 @@ saagie {
     - The description of the project that will be created.
     - type: **string**
 
-* **technologybycategory** *(mandatory)*
+* **technologyByCategory** *(mandatory)*
       List of 
     - **category**: 
           - The category for the processing.
@@ -53,7 +55,7 @@ saagie {
 
     - **technologyid** List of technologies. This can be retrieved using gradle task [technologyList](https://github.com/saagie/gradle-saagie-dataops-plugin/wiki/technologyList).  
 
-* **authorizedgroups** *(mandatory)*
+* **authorizedGroups** *(mandatory)*
        List of 
     - **id**: 
           - ID of the group to grant access to this project. Group ID can be retrieved using gradle task [groupList](https://github.com/saagie/gradle-saagie-dataops-plugin/wiki/groupList)
@@ -77,8 +79,7 @@ saagie {
           category = "Processing",
           technologybycategory = {
               [ { category = 'Extraction', technologyid=['e1a67e39-ede6-4845-85b7-9bc683cc928d',"7ed4289a-230b-4258-b586-d5466fcd4ec5"]}]
-        },
-          authorizedgroups = { [ { id = 'ac10a951-76bb-4493-8435-aba45b8bcf30', role='ROLE_PROJECT_VIEWER'} ] }        
+          authorizedGroups = { [ { id = 'ac10a951-76bb-4493-8435-aba45b8bcf30', role='ROLE_PROJECT_VIEWER'} ] }        
 }
 ```
 
