@@ -6,7 +6,7 @@ The task can be launched with the command ```gradle projectsUpdate```.
 
 ### Configuration
 
-The configuration allows to create a new project.
+The configuration allows to update a new project.
 
 #### Configuration object
 
@@ -39,7 +39,7 @@ saagie {
     - The id of the project that will be updated.
     - type: **string**
 
-* **name** *(mandatory)*
+* **name** *(optional)*
     - The name of the job that will be created.
     - type: **string**
 
@@ -47,7 +47,7 @@ saagie {
     - The description of the project that will be created.
     - type: **string**
 
-* **technologyByCategory** *(mandatory)*
+* **technologyByCategory** *(optional)*
       List of 
     - **category**: 
           - The category for the processing.
@@ -57,7 +57,7 @@ saagie {
 
     - **technologyid** List of technologies. This can be retrieved using gradle task [technologyList](https://github.com/saagie/gradle-saagie-dataops-plugin/wiki/technologyList).  
 
-* **authorizedGroups** *(mandatory)*
+* **authorizedGroups** *(optional)*
        List of 
     - **id**: 
           - ID of the group to grant access to this project. Group ID can be retrieved using gradle task [groupList](https://github.com/saagie/gradle-saagie-dataops-plugin/wiki/groupList)
