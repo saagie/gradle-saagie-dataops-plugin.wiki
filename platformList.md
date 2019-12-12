@@ -20,14 +20,12 @@ saagie {
         proxyPort = <proxy_port>
         acceptSelfSigned = <accept_self_signed>
         jwt = true
-        realm = <realm>
     }
     ...
 }
 ```
 
 ```jwt``` is mandatory and must be set to true for this call.
-```realm``` is also mandatory it's the first part of the url : ex: saagie for https://saagie-beta.prod.saagie.io/
 
 ### Configuration Examples
 ```
