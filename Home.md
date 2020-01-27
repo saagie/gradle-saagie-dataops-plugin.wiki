@@ -32,10 +32,8 @@ using Gradle, with Saagie.
 * [Stop an existing pipeline instance](projectsStopPipelineInstance)
 * [Delete an existing pipeline](projectsDeletePipeline)
 * [Lists all Pipelines of a project](projectsListPipelines)
-
-
-
-
+* [Export existing pipeline](projectsExportPipeline)
+* [Import a new pipeline](projectsImportPipeline)
 
 
 ### III. Miscellaneous
