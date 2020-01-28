@@ -39,12 +39,12 @@ saagie {
 #### Properties explanation
 * Either Job or Pipeline ID's are mandatory. 
 
-* Job *
+## Job
 * **id** 
     - The unique id of the job that will be exported.
     - type: **string**
 
-* Pipeline *
+## Pipeline
 * **id** 
     - The unique id of the pipeline that will be exported.
     - type: **string**
@@ -54,6 +54,7 @@ saagie {
     - type: **boolean**
     - default: false
 
+## export
 * **export_file_path** *(mandatory)*
     - The file path to store the exported artifact
     - type: **string**
