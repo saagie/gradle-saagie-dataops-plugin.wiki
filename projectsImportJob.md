@@ -36,6 +36,10 @@ saagie {
 }
 ```
 
+Importing behavior rules :
+* the id of the job is not imported.
+* if a job with the same name already exists, it's creating a new version of the job.
+* if no job exists with the same name, it's creating a new job.
 
 #### Properties explanation
 
