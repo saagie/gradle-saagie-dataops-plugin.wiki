@@ -23,8 +23,6 @@ using Gradle, with Saagie.
 * [Get job instance status](projectsGetJobInstanceStatus)
 * [Stop an existing job Instance](projectsStopJobInstance)
 * [Archive an existing job](projectsArchiveJob)
-* [Export existing job](projectsExportJob)
-* [Import a new job](projectsImportJob)
 * [Create a new pipeline in a project](projectsCreatePipeline)
 * [Update an existing pipeline](projectsUpdatePipeline)
 * [Run an existing pipeline](projectsRunPipeline)
@@ -34,6 +32,10 @@ using Gradle, with Saagie.
 * [Lists all Pipelines of a project](projectsListPipelines)
 * [Export existing pipeline](projectsExportPipeline)
 * [Import a new pipeline](projectsImportPipeline)
+* [Export existing job](projectsExportJob)
+* [Import a new job](projectsImportJob)
+* [Export - Artifacts](projectsExport)
+* [Import - Artifacts](projectsImport)
 
 
 ### III. Miscellaneous
