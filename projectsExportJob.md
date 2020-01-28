@@ -24,6 +24,8 @@ saagie {
     job {
           id = <job_uid>
         }
+
+    
     export {
           export_file_path = <path to store the exported artifact>
           overwrite= <if a previous file exists overwrite true | false>          
