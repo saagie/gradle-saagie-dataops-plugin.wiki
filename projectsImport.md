@@ -74,8 +74,21 @@ It returns back status.
 
 ```
 {
- "status": "success"
- "id": "f1a67z39-ft98-4845-92b7-9dc683cc928g"
+ "status"="success"
+ "job"=[
+         {id='f1a67z39-ft98-4845-92b7-9dc683cc928g' name='Customer SF Extract'}
+         {id='g8503x43-h43h-9800-2kn4-8drv03p39d03'  name='Customer DB Extract'}
+
+  ]
+ "pipeline"=[
+         {id='b1fg7639-w398-g845-24b7-f56db1czc928g' name='Customer 360'}
+         
+
+  ]
+
+
+
+}
 }
 ```
 
