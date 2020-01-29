@@ -1,6 +1,6 @@
 # Export Artifacts ( Job, Pipeline , Apps etc)
 
-This task allows you to export artifacts like jobs, pipeline, apps etc  so it can be imported to a new project or environment. 
+This task allows you to export artifacts like jobs, pipelines, apps etc  so it can be imported to a new project or environment. 
 
 The task can be launched with the command ```gradle projectsExport```.
 
@@ -22,10 +22,10 @@ saagie {
     }
 
     job {
-          id = <job_uid>
+          ids = ['job_id1','job_id2'....] 
         }
     pipeline {
-          id = <pipeline_uid>
+          ids = ['pipeline_id1','pipeline_id2'.....]
           include_job=<true|false>
     }
     export {
@@ -40,13 +40,13 @@ saagie {
 * Either Job or Pipeline ID's are mandatory. 
 
 ## Job
-* **id** 
-    - The unique id of the job that will be exported.
+* **ids** 
+    - The unique list to comma separated job ids  that will be exported
     - type: **string**
 
 ## Pipeline
-* **id** 
-    - The unique id of the pipeline that will be exported.
+* **ids** 
+    - The unique list of pipeline ids that will be exported.
     - type: **string**
 
 * **include_job** *(optional)*
