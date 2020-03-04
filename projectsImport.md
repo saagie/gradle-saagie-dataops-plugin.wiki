@@ -20,7 +20,7 @@ saagie {
     project {
       id = <project_uid> 
     }
-    import {
+    importJob {
           import_file = <File Name with full path>          
     }
     propertyOverride{
@@ -61,7 +61,7 @@ saagie {
     }
 
    
-    import {
+    importJob {
           import_file = "/home/saagie/export/Customer360Pipeline_V1.0.zip"
                     
     }
@@ -101,7 +101,7 @@ It returns back status.
 * if no job exists with the same name, it's creating a new job.
 
 ### Processing Logic
-* The import will scan the zip file first for all Jobs in the zip and then using task projectCreateJob create them in the target environment.  
+* The importJob will scan the zip file first for all Jobs in the zip and then using task projectCreateJob create them in the target environment.  
 * Use JobName to determine if a new job to be created or a new version. 
 * Once all jobs are created then start processing pipelines. 
 * the pipeline.json needs job id's but since the are different the first step is to use the job names to retrieve the jobid and then use this in pipeline.json. 
@@ -143,4 +143,4 @@ saagie {
          - package
             dump of the archive files eg: For Python Job its python scripts or the zip file that was uploaded.  
 ```
-The import job would first check if there are any jobs that needs to be imported. If yes then import the job and on succes, import the pipleline  and if pipelineOverride is provided then only over ride those values and import using the gradle task projectsCreatePipeline. 
+The importJob job would first check if there are any jobs that needs to be imported. If yes then import the job and on succes, import the pipleline  and if pipelineOverride is provided then only over ride those values and import using the gradle task projectsCreatePipeline. 
