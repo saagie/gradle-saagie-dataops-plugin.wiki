@@ -22,7 +22,7 @@ using Gradle, with Saagie.
 * [Run an existing job](projectsRunJob)
 * [Get job instance status](projectsGetJobInstanceStatus)
 * [Stop an existing job Instance](projectsStopJobInstance)
-* [Archive an existing job](projectsArchiveJob)
+* [Delete an existing job](projectsArchiveJob)
 * [Create a new pipeline in a project](projectsCreatePipeline)
 * [Update an existing pipeline](projectsUpdatePipeline)
 * [Run an existing pipeline](projectsRunPipeline)
