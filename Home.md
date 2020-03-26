@@ -11,7 +11,7 @@ using Gradle, with Saagie.
 * [Lists all platforms](platformList)
 * [Lists all technologies](technologyList)
 * [Lists all groups](groupList)
-* [Lists all projects of an environment](projectsList)                   
+* [Lists all projects of an platform](projectsList)                   
 * [Lists all jobs of a project](projectsListJobs)
 * [Lists all technologies of a project](projectsListTechnologies)
 * [Create a new project](projectsCreate)
