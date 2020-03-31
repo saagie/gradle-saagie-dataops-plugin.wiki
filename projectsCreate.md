@@ -1,6 +1,6 @@
 # Create project
 
-This task allows you to create a brand new project
+This task allows you to create a new project
 
 The task can be launched with the command ```gradle projectsCreate```.
 
@@ -87,7 +87,9 @@ saagie {
 ```
 {
  "project": {
-    "id" : "500c0ac9-3d87-413d-b563-d2c06c0d9524"
+    "id" : "500c0ac9-3d87-413d-b563-d2c06c0d9524",
+    "name" : "My Job",
+    "description" : "my description"
   }
 }
 ```
