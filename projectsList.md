@@ -41,19 +41,20 @@ saagie {
 ```
 [
   {
-    "id" :4,
-    "name" : "Dev",
-    "description" : "Description..",
+    "id": "7ed4289a-230b-4258-b586-d5466fcd4ec5",
+    "name": "[Demo] Customer 360",
+    "creator": "shivakumar.gokaram",
+    "description": "US GTM - Showcase Demo Project",
+    "jobsCount": 8,
+    "status": "READY"
   },
   {
-    "id" :5,
-    "name" : "QA",
-    "description" : "Description..",
-  },
- {
-    "id" :10,
-    "name" : "prod",
-    "description" : "Description..",
+    "id": "ac10a951-76bb-4493-8435-aba45b8bcf30",
+    "name": "[DEMO] Data ingestion & expositions",
+    "creator": "adrien.blind",
+    "description": "The purpose of this demo is to ingest data from third-part systems, to feed a dataset of the datalake ; consolidated data is then shared accross the IS, through Hive / Impala, as well as through the graphQL API. Sharing is secure, as the dataset is only accessible to granted account, regarding the access policy.",
+    "jobsCount": 7,
+    "status": "READY"
   }
 ]
 ```
