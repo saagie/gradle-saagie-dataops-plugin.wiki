@@ -29,8 +29,9 @@ saagie {
           include_job=<true|false>
     }
     export {
-          export_file_path = <path to store the exported artifact>
-          overwrite= <if a previous file exists overwrite true | false>          
+          export_file = <File name and path to store the exported artifact archive>
+          overwrite= <if a previous file exists overwrite true | false> 
+          temporary_directory= < temporary directory used for exports"
     }
 }
 ```
@@ -55,14 +56,19 @@ saagie {
     - default: false
 
 ## export
-* **export_file_path** *(mandatory)*
-    - The file path to store the exported artifact
+* **export_file** *(mandatory)*
+    - The file name with full path for the export archive. The exported file is of zip format and needs to end with .zip extension. 
     - type: **string**
 
 * **overwrite** *(optional)*
     - if a previous version of file exists, overwrite the file. 
     - type: **boolean** ( true | false)
     - default: false 
+
+* **temporary_directory** *(optional)*
+    - The directory location to use as the task creates the export archive. 
+    - type: **string** 
+    - default: USES the host platform temp directory. Ref to JAVA TEMP ...
 
 ### Examples
 
