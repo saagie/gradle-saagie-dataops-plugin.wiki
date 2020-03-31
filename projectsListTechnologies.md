@@ -44,20 +44,40 @@ saagie {
 ```
 [
   {
-     "id":"39510510-7262-459d-83c2-8e5d2e8bbdd8",
-     "label":"Docker",
-     "isAvailable":true
+    "id": "13522063-c18b-4ecd-b61f-3bae1e0ad93c",
+    "label": "Python",
+    "isAvailable": true,
+    "icon": "python",
+    "features": []
   },
   {
-    "id":"a8a76a2a-f6cc-4271-aeea-445d06aa3396",
-    "label":"Java/Scala",
-    "isAvailable":true
-  }, 
-  {
-    "id":"13522063-c18b-4ecd-b61f-3bae1e0ad93c",
-    "label":"Python",
-    "isAvailable":true
+    "id": "66d79135-7915-49d2-bb26-0fdcbdac80d1",
+    "label": "SQOOP",
+    "isAvailable": true,
+    "icon": "sqoop",
+    "features": []
   },
-  ...
+  {
+    "id": "39510510-7262-459d-83c2-8e5d2e8bbdd8",
+    "label": "Docker",
+    "isAvailable": true,
+    "icon": "docker",
+    "features": [
+      {
+        "field": "DOCKER_INFO",
+        "label": "Docker image",
+        "isMandatory": true,
+        "comment": null,
+        "defaultValue": "hello-world"
+      },
+      {
+        "field": "SCHEDULER",
+        "label": "Scheduled",
+        "isMandatory": true,
+        "comment": null,
+        "defaultValue": null
+      }
+    ]
+  }
 ]
 ```
