@@ -24,7 +24,7 @@ using Gradle, with Saagie.
 * [Stop an existing job Instance](projectsStopJobInstance)
 * [Delete an existing job](projectsArchiveJob)
 * [Create a new pipeline in a project](projectsCreatePipeline)
-* [Update an existing pipeline](projectsUpdatePipeline)
+* [Upgrade an existing pipeline to a new version](projectsUpdatePipeline)
 * [Run an existing pipeline](projectsRunPipeline)
 * [Get pipeline instance status](projectsGetPipelineInstanceStatus)
 * [Stop an existing pipeline instance](projectsStopPipelineInstance)
