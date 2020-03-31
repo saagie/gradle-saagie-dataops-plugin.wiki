@@ -28,10 +28,10 @@ saagie {
           ids = ['pipeline_id1','pipeline_id2'.....]
           include_job=<true|false>
     }
-    export {
+    exportArtifacts {
           export_file = <File name and path to store the exported artifact archive>
           overwrite= <if a previous file exists overwrite true | false> 
-          temporary_directory= < temporary directory used for exports"
+          temporary_directory= < temporary directory used for creating exporting archive >
     }
 }
 ```
@@ -84,9 +84,10 @@ saagie {
     job {
           id = "500c0ac9-3d87-413d-b563-d2c06c0d9524"
         }
-    export {
-          export_file_path = "/home/saagie/export/"
-          overwrite=true          
+    exportArtifacts {
+          export_file = "./job/export.zip"
+          overwrite=true
+	  temporary_directory='/tmp'
     }
 }
 ```
