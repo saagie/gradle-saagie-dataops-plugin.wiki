@@ -27,7 +27,7 @@ saagie {
 
 ```jwt``` is mandatory and must be set to true for this call.
 
-### Configuration Examples
+### Configuration Example
 ```
 saagie {
     server {
