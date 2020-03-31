@@ -6,7 +6,7 @@ The task can be launched with the command ```gradle projectsRunPipeline```.
 
 ### Configuration
 
-The configuration pipeline allows to run job.
+The configuration allows to run pipeline.
 
 #### Configuration object
 
@@ -31,7 +31,7 @@ saagie {
 #### Properties explanation
 
 * **id** *(mandatory)*
-    - The unique id of the pipeline that will be updated.
+    - The unique id of the pipeline that will be executed.
     - type: **string**
 
 ### Examples
@@ -58,7 +58,8 @@ It returns the id of the pipeline instance.
 ```
 {
  "runPipeline": {
-    "id" : "a50cce6b-052d-42bc-bbf0-076df07a9a04"
+    "id" : "a50cce6b-052d-42bc-bbf0-076df07a9a04",
+    "status" : "REQUESTED"
   }
 }
 ```
