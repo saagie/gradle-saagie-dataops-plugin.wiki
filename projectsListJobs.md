@@ -22,7 +22,7 @@ saagie {
 
 #### Properties explanation
 * **id** *(mandatory)*
-    - The id of the project. ProjectID can be retrieved using the [ProjectList](https://github.com/saagie/gradle-saagie-dataops-plugin/wiki/projectsList)  gradle task. 
+    - The id of the project.  id  can be retrieved using the [ProjectList](https://github.com/saagie/gradle-saagie-dataops-plugin/wiki/projectsList)  gradle task. 
     - type: **string**
 
 ### Configuration Examples
