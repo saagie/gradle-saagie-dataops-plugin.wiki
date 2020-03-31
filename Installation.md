@@ -4,3 +4,50 @@ Gradle version 5.x and above is supported for the plugin.
 
 
 # configuration
+
+Setup the initial saagie server object with the required connection and authentication options to interact with saagie instance. 
+
+#### Configuration object
+
+Once your ```saagie``` object is available on your project with the ```server``` correctly set up,
+you are ready to go.
+```
+saagie {
+    server {
+        url = <platform_url>
+        login = <login>
+        password = <password>
+        proxyHost = <proxy_host>
+        proxyPort = <proxy_port>
+        acceptSelfSigned = <accept_self_signed>
+        jwt = true
+    }
+    ...
+}
+```
+
+#### Properties explanation
+
+* **url** *(mandatory)*
+    - The URL for your Saagie instance.
+    - type: **string**
+
+* **login** *(mandatory)*
+    - The username used to login to Saagie UI.
+    - type: **string**
+
+* **proxyHost** *(optional)*
+    - If proxy server is required to access , provide host of proxy.
+    - type: **string**
+
+* **proxyPort** *(optional)*
+    - If proxy server is required to access , provide host of proxy.
+    - type: **string**
+
+* **acceptSelfSigned** *(optional)*
+    - If self signed certs are used on your Saagie instance then set this parameter to true.
+    - type: **boolean**
+
+* **jwt** *(optional)*
+    - If Saagie instance is hosted on public cloud set this to true. 
+    - type: **boolean**
