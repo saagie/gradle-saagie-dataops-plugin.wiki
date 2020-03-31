@@ -20,8 +20,9 @@ saagie {
     project {
       id = <project_uid> 
     }
-    importJob {
-          import_file = <File Name with full path>          
+    importArtifacts {
+          import_file = <File Name with full path>  
+          temporary_directory= < temporary directory used for creating exporting archive >        
     }
     propertyOverride{
           isScheduled = <scheduled_true_false>
@@ -43,6 +44,12 @@ saagie {
     - The file path to import
     - type: **string**
 
+* **temporary_directory** *(optional)*
+    - The directory location to use as the task creates the export archive. 
+    - type: **string** 
+    - default: USES the host platform temp directory. Ref to JAVA TEMP ...
+
+
 * **propertyOverride** (optional)
    - Provides an ability to override values thats in export. This provides a flexible option to set environment specific values.  The values thats currently supported are isScheduled,cronScheduling, alerting.
 
@@ -61,7 +68,7 @@ saagie {
     }
 
    
-    importJob {
+    importArtifacts {
           import_file = "/home/saagie/export/Customer360Pipeline_V1.0.zip"
                     
     }
