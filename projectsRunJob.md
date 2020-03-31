@@ -6,7 +6,7 @@ The task can be launched with the command ```gradle projectsRunJob```.
 
 ### Configuration
 
-The configuration job allows to run job.
+The configuration allows to run a job.
 
 #### Configuration object
 
@@ -31,7 +31,7 @@ saagie {
 #### Properties explanation
 
 * **id** *(mandatory)*
-    - The unique id of the job that will be updated.
+    - The unique id of the job that will be executed.
     - type: **string**
 
 ### Examples
@@ -53,12 +53,13 @@ saagie {
 
 ### Response Payload Example
 
-It returns the id of the job instance.
+It returns the id of the job instance and status 
 
 ```
 {
  "runJob": {
-    "id" : "a50cce6b-052d-42bc-bbf0-076df07a9a04"
-  }
+    "id" : "a50cce6b-052d-42bc-bbf0-076df07a9a04",
+    "status":"REQUESTED"
+   }
 }
 ```
