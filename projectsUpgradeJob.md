@@ -1,12 +1,12 @@
-# Update job
+# Upgrade job
 
-This task allows you to update a existing job in a project
+This task allows you to upgrade a existing job in a project to a new version
 
-The task can be launched with the command ```gradle projectsUpdateJob```.
+The task can be launched with the command ```gradle projectsUpgradeJob```.
 
 ### Configuration
 
-The configuration job allows to update a job.
+The configuration job allows to upgrade a job to a new version.
 
 #### Configuration object
 
@@ -131,5 +131,12 @@ saagie {
         name= "example2.py"
       }
     }
+}
+```
+
+### Response Payload Example
+```
+{
+ "status": "success"
 }
 ```
