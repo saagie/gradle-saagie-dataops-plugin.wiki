@@ -1,6 +1,6 @@
 # List Platforms
 
-This task allows you to list all platforms 
+This task allows to list all platforms accessible to you. 
 
 The task can be launched with the command ```gradle platformList```.
 
@@ -45,17 +45,52 @@ saagie {
 ```
 [
   {
-    "id" :4,
-    "name" : "Dev"
+    "platformId": 4,
+    "platformName": "Demo",
+    "permissions": [
+      {
+        "artifact": {
+          "type": "PROJECTS"
+        },
+        "role": "ROLE_PROJECT_MANAGER"
+      },
+      {
+        "artifact": {
+          "type": "PROJECTS_CREATOR"
+        },
+        "role": "ROLE_PROJECT_CREATOR"
+      },
+      {
+        "artifact": {
+          "type": "PROJECTS_ENVVAR_EDITOR"
+        },
+        "role": "ROLE_PROJECT_ENVVAR_EDITOR"
+      }
+    ]
   },
   {
-    "id" :5,
-    "name" : "QA"
-
-  },
- {
-    "id" :10,
-    "name" : "prod"
+    "platformId": 12,
+    "platformName": "Training",
+    "permissions": [
+      {
+        "artifact": {
+          "type": "PROJECTS"
+        },
+        "role": "ROLE_PROJECT_MANAGER"
+      },
+      {
+        "artifact": {
+          "type": "PROJECTS_CREATOR"
+        },
+        "role": "ROLE_PROJECT_CREATOR"
+      },
+      {
+        "artifact": {
+          "type": "PROJECTS_ENVVAR_EDITOR"
+        },
+        "role": "ROLE_PROJECT_ENVVAR_EDITOR"
+      }
+    ]
   }
 ]
 ```
