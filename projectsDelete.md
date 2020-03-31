@@ -28,12 +28,12 @@ saagie {
 #### Properties explanation
 
 * **id** *(mandatory)*
-    - The unique id of the job that will be updated.
+    - The unique id of the project that will be deleted.
     - type: **string**
 
 ### Examples
 
-#### Starting one job
+#### Deleting project
 ```
 saagie {
     server {...}
