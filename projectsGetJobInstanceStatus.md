@@ -31,7 +31,7 @@ saagie {
 #### Properties explanation
 
 * **id** *(mandatory)*
-    - The unique id of the job instance
+    - The unique id of the job instance.  
     - type: **string**
 
 ### Examples
@@ -53,7 +53,5 @@ saagie {
 
 ### Response Payload Example
 ```
-{
- "status": "success"
-}
+{"status":"SUCCEEDED"}
 ```
