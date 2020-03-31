@@ -12,14 +12,23 @@ Once your ```saagie``` object is available on your project with the ```server```
 you are ready to go.
 ```
 saagie {
-    server {...}
+    server {
+        url = <platform_url>
+        login = <login>
+        password = <password>
+        proxyHost = <proxy_host>
+        proxyPort = <proxy_port>
+        acceptSelfSigned = <accept_self_signed>
+        environment = <platform_id>
+    }
+    ...
 }
 ```
 
 #### Properties explanation
 
 
-### Configuration Examples
+### Configuration Example
 ```
 saagie {
     server {
