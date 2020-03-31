@@ -16,7 +16,6 @@ saagie {
         url = <platform_url>
         login = <login>
         password = <password>
-        jwt = true
     }
 }
 ```
@@ -29,7 +28,6 @@ saagie {
         url = https://saagie-beta.prod.saagie.io/
         login = 'my-login'
         password = 'my-password'
-        jwt = true
     }
    
 }
@@ -38,12 +36,9 @@ saagie {
 ### Response Payload Example
 ```
 [
-  {
-     "name":"admingrp"
-     
-  },
-  {
-    "name":"opsgrp"
-  }
+  "saagie-sales",
+  "hadoop_acl_admin",
+  "saagie-service",
+  "hadoop_admin"
 ]
 ```
