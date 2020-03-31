@@ -1,12 +1,12 @@
-# Archive job
+# Delete job
 
 This task allows you to archive(delete) an existing job.
 
-The task can be launched with the command ```gradle projectsArchiveJob```.
+The task can be launched with the command ```gradle projectsDeleteJob```.
 
 ### Configuration
 
-The configuration job allows to run job.
+The configuration allows to delete a job. 
 
 #### Configuration object
 
@@ -31,7 +31,7 @@ saagie {
 #### Properties explanation
 
 * **id** *(mandatory)*
-    - The unique id of the job that will be updated.
+    - The unique id of the job that will be deleted.
     - type: **string**
 
 ### Examples
