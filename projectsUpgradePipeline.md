@@ -105,3 +105,10 @@ saagie {
     }
 }
 ```
+
+### Response Payload Example
+```
+{
+ "status": "success"
+}
+```
