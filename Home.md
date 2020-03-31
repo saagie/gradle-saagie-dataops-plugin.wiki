@@ -18,7 +18,7 @@ using Gradle, with Saagie.
 * [Update a existing project](projectsUpdate)
 * [Delete a project](projectsDelete)
 * [Create a new job in a project](projectsCreateJob)
-* [Upgrade an existing job to new version](projectsUpgradeJob)
+* [Upgrade an existing job to new version](projectsUpdateJob)
 * [Run an existing job](projectsRunJob)
 * [Get job instance status](projectsGetJobInstanceStatus)
 * [Stop an existing job Instance](projectsStopJobInstance)
