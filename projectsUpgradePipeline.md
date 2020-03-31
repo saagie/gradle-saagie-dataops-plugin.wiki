@@ -1,12 +1,12 @@
-# Update Pipeline
+# Upgrade Pipeline
 
-This task allows you to update an existing pipeline in the project
+This task allows you to upgrade an existing pipeline in the project to a new version. 
 
 The task can be launched with the command ```gradle projectsUpdatePipeline```.
 
 ### Configuration
 
-The configuration object pipeline allows to update a pipeline in the project.
+The configuration object pipeline allows to upgrade a pipeline in the project.
 
 #### Configuration object
 
