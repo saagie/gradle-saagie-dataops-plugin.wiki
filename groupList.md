@@ -16,6 +16,8 @@ saagie {
         url = <platform_url>
         login = <login>
         password = <password>
+        jwt = true | false
+        environment = <platform_number>
     }
 }
 ```
@@ -29,6 +31,8 @@ saagie {
         url = https://saagie-beta.prod.saagie.io/
         login = 'my-login'
         password = 'my-password'
+        jwt = true
+        environment = 3
     }
    
 }
