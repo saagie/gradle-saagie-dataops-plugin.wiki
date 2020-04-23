@@ -20,6 +20,7 @@ saagie {
 }
 ```
 jwt is mandatory and must be set to true for this call.
+environment is mandatory too.
 
 ### Configuration Examples
 ```
