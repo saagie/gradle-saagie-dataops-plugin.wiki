@@ -32,7 +32,7 @@ using Gradle, with Saagie.
 * [Lists all Pipelines of a project](projectsListPipelines)
 * [Export - Artifacts](projectsExport)
 * [Import - Artifacts](projectsImport)
-
+* [Export V1 - Artifacts](projectsExportV1)
 
 ### III. Miscellaneous
 * [Packaging](Packaging)
