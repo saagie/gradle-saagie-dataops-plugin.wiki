@@ -19,10 +19,12 @@ saagie {
 
     job {
           ids = ['job_id1','job_id2'....] 
+          include_all_versions=<true|false>
         }
     pipeline {
           ids = ['pipeline_id1','pipeline_id2'.....]
           include_job=<true|false>
+          include_all_versions=<true|false>
     }
     exportArtifacts {
           export_file = <File name and path to store the exported artifact archive>
@@ -41,6 +43,11 @@ saagie {
     - The unique list to comma separated job ids  that will be exported
     - type: **string**
 
+* **include_all_versions** *(optional)*
+    - If set to true, the export will include all the versions for jobs . 
+    - type: **boolean**
+    - default: false
+
 ## Pipeline
 * **ids** 
     - The unique list of pipeline ids that will be exported.
@@ -50,6 +57,12 @@ saagie {
     - If set to true, the export will include all the jobs defined in the pipeline. 
     - type: **boolean**
     - default: false
+
+* **include_all_versions** *(optional)*
+    - If set to true, the export will include all the versions of the pipeline . 
+    - type: **boolean**
+    - default: false
+
 
 ## export
 * **export_file** *(mandatory)*
