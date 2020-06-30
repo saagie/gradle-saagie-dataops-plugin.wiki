@@ -19,6 +19,7 @@ saagie {
 
     project {
       id = <project_uid> 
+      include_all_artifacts=<true|false>
     }
 
     job {
@@ -45,7 +46,16 @@ saagie {
 
 
 #### Properties explanation
-* Either Job or Pipeline ID's are mandatory. 
+
+## Project
+* **id** 
+    - The project ID to export artifacts from. 
+    - type: **string**
+* **include_all_artifacts** *(optional)*
+    - If set to true, the export will include all the artifacts from the project including environment variables, pipelines and jobs. 
+    - type: **boolean**
+    - default: false
+
 
 ## Job
 * **ids** 
@@ -63,12 +73,17 @@ saagie {
     - default: false
 
 ## Environment Variables
-* **name** 
+* **scope** 
+    - Specify the type of Environment Variable ( Global or Project Specific )
+    - type: **string**
+    - default: project
+
+* **name** *(optional)*
     - The unique list of environment variable names that will be exported.
     - type: **string**
 
 * **include_all_var** *(optional)*
-    - If set to true, the export will include all the environment variables defined in the project. name is not required if this is set to true.  
+    - If set to true, the export will include all the environment variables. name is not required if this is set to true.  
     - type: **boolean**
     - default: false
 
