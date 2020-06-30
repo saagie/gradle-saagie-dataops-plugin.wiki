@@ -1,6 +1,6 @@
 # Export Artifacts ( Job, Pipeline , Apps etc)
 
-This task allows you to export artifacts like jobs, pipelines, apps etc  so it can be imported to a new project or environment. 
+This task allows you to export artifacts like jobs, pipelines, apps and environment variables  so it can be imported to a new project or environment. 
 
 The task can be launched with the command ```gradle projectsExport```.
 
@@ -28,6 +28,13 @@ saagie {
           ids = ['pipeline_id1','pipeline_id2'.....]
           include_job=<true|false>
     }
+    
+    env {
+         scope = <global|project>
+         include_all_var=<true|false>
+         name = ['env_id1','env_id2']
+     }
+
     exportArtifacts {
           export_file = <File name and path to store the exported artifact archive>
           overwrite= <if a previous file exists overwrite true | false> 
@@ -54,6 +61,19 @@ saagie {
     - If set to true, the export will include all the jobs defined in the pipeline. 
     - type: **boolean**
     - default: false
+
+## Environment Variables
+* **name** 
+    - The unique list of environment variable names that will be exported.
+    - type: **string**
+
+* **include_all_var** *(optional)*
+    - If set to true, the export will include all the environment variables defined in the project. name is not required if this is set to true.  
+    - type: **boolean**
+    - default: false
+
+
+
 
 ## export
 * **export_file** *(mandatory)*
@@ -101,18 +121,4 @@ It returns back status.
  "status": "success"
  "exportfile": "/home/saagie/export/MyAnalyticsJob_V1.0.zip"
 }
-```
-
-```
-<Root_Folder>
-  -Pipeline
-    -<UUID of Pipeline>
-       pipeline.json - contains the full definition of the pipeline . The json format is exactly the same as that used to create pipeline
-
-(If include_job is set then it will also inlcude the export of the associated jobs that are part of the pipeline. )
-  -Job
-    -<UUID of Job>
-         job.json - Contains the full definition of the job from the export. The json format is exactly the same as that used to create the job. 
-         - package
-            dump of the archive files eg: For Python Job its python scripts or the zip file that was uploaded. 
 ```
