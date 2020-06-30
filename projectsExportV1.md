@@ -26,6 +26,10 @@ saagie {
           include_job=<true|false>
           include_all_versions=<true|false>
     }
+    env {
+         include_all_var=<true|false>
+         name = ['env_id1','env_id2']
+     }
     exportArtifacts {
           export_file = <File name and path to store the exported artifact archive>
           overwrite= <if a previous file exists overwrite true | false> 
@@ -63,6 +67,16 @@ saagie {
     - type: **boolean**
     - default: false
 
+## Environment Variables
+
+* **name** *(optional)*
+    - The unique list of environment variable names that will be exported.
+    - type: **string**
+
+* **include_all_var** *(optional)*
+    - If set to true, the export will include all the environment variables. name is not required if this is set to true.  
+    - type: **boolean**
+    - default: false
 
 ## export
 * **export_file** *(mandatory)*
