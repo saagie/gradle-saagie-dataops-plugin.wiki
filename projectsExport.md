@@ -137,3 +137,7 @@ It returns back status.
  "exportfile": "/home/saagie/export/MyAnalyticsJob_V1.0.zip"
 }
 ```
+
+# UseCases
+##  Move a project to a new platform
+Export at the project level by specifying the Project ID and setting the include_all_artifacts to true. 
