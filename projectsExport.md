@@ -139,5 +139,8 @@ It returns back status.
 ```
 
 # UseCases
-##  Move a project to a new platform
+##  Move / Copy a project to a new platform
 Export at the project level by specifying the Project ID and setting the include_all_artifacts to true. 
+
+##  Move / Copy a Selective list of Pipelines and its dependent Jobs
+Export pipelines by providing a list and then set include_job to true to include jobs. 
