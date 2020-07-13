@@ -22,7 +22,7 @@ saagie {
     }
     importArtifacts {
           import_file = <File Name with full path>  
-          temporary_directory= < temporary directory used for creating exporting archive >        
+          temporary_directory= < temporary directory used for extracting archive >        
     }
     propertyOverride{
           isScheduled = <scheduled_true_false>
