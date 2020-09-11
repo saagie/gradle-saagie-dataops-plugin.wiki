@@ -21,6 +21,7 @@ saagie {
         proxyPort = <proxy_port>
         acceptSelfSigned = <accept_self_signed>
         jwt = true
+        timeout = 60
     }
     ...
 }
@@ -51,3 +52,7 @@ saagie {
 * **jwt** *(optional)*
     - If Saagie instance is hosted on public cloud set this to true. 
     - type: **boolean**
+
+* **timeout** *(optional)*
+    - Value in secs before the connection is times out.  
+    - type: **integer**
