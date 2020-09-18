@@ -15,6 +15,7 @@ you need to fill the jobs list with ids of the ones to be run.
 
 ```
 saagie {
+    newTaskContext {}
     server {...}
 
     project {
@@ -46,7 +47,8 @@ saagie {
 
 
 #### Properties explanation
-
+## newTaskContext
+* Usefull when declaring multiple customs tasks in the same build, with this property you are sure that each task is in different configuration context. 
 ## Project
 * **id** 
     - The project ID to export artifacts from. 
