@@ -45,6 +45,7 @@ saagie {
      apps {
          ids = ['app_id1','app_id2'.....]
          include_all_versions = <true|false>
+         include_dockercredentials = <true|false>
      }
 
     exportArtifacts {
@@ -116,6 +117,12 @@ saagie {
 
 * **include_all_versions** *(optional)*
     - If set to true, the export will include all the versions of the of the app. 
+    - type: **boolean**
+    - default: false
+
+
+* **include_dockercredentials** *(optional)*
+    - If set to true, the export will include all the docker credentials used by the APP. 
     - type: **boolean**
     - default: false
 
