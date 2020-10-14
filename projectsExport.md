@@ -37,6 +37,16 @@ saagie {
          name = ['env_id1','env_id2']
      }
 
+     dockerRegistry {
+         include_all=<true|false>
+         name = [ 'RegistryURL';'Username' , 'RegistryURL';'Username' ]
+     }
+     
+     apps {
+         ids = ['app_id1','app_id2'.....]
+         include_all_versions = <true|false>
+     }
+
     exportArtifacts {
           export_file = <File name and path to store the exported artifact archive>
           overwrite= <if a previous file exists overwrite true | false> 
@@ -89,7 +99,25 @@ saagie {
     - type: **boolean**
     - default: false
 
+## Docker Credentials
+* **name** *(optional)*
+    - The unique list of Docker Registry name that will be exported. The format is <URL;Username>
+    - type: **string**
 
+* **include_all** *(optional)*
+    - If set to true, the export will include all the docker registry entires. name is not required if this is set to true.  
+    - type: **boolean**
+    - default: false
+
+## Apps
+* **ids** 
+    - The unique list to comma separated app ids  that will be exported
+    - type: **string**
+
+* **include_all_versions** *(optional)*
+    - If set to true, the export will include all the versions of the of the app. 
+    - type: **boolean**
+    - default: false
 
 
 ## export
