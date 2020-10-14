@@ -100,7 +100,7 @@ saagie {
     - type: **boolean**
     - default: false
 
-## Docker Credentials
+## Docker Credentials (Not Supported in Current Release)
 * **name** *(optional)*
     - The unique list of Docker Registry name that will be exported. The format is <URL;Username>
     - type: **string**
@@ -110,7 +110,7 @@ saagie {
     - type: **boolean**
     - default: false
 
-## Apps
+## Apps (Not Supported in Current Release)
 * **ids** 
     - The unique list to comma separated app ids  that will be exported
     - type: **string**
