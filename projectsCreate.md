@@ -30,7 +30,7 @@ saagie {
           ]
         authorizedGroups = [ {
            id='group id '
-           role = 'type of Authroization role'
+           role = 'type of Authorization role'
         } ]
 }
 ```
@@ -74,12 +74,11 @@ saagie {
     server {...}
 
     project {  
-          name = "My Job",
+          name = "My Project",
           description = "my description",
-          category = "Processing",
-          technologybycategory = {
+          technologyByCategory = {
               [ { category = 'Extraction', technologyid=['e1a67e39-ede6-4845-85b7-9bc683cc928d',"7ed4289a-230b-4258-b586-d5466fcd4ec5"]}]
-          authorizedGroups = { [ { id = 'ac10a951-76bb-4493-8435-aba45b8bcf30', role='ROLE_PROJECT_VIEWER'} ] }        
+          authorizedGroups = { [ { id = 'groupe-test', role='ROLE_PROJECT_VIEWER'} ] }        
 }
 ```
 
@@ -88,7 +87,7 @@ saagie {
 {
  "project": {
     "id" : "500c0ac9-3d87-413d-b563-d2c06c0d9524",
-    "name" : "My Job",
+    "name" : "My Project",
     "description" : "my description"
   }
 }
