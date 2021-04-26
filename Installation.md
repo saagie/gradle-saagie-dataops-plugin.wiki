@@ -1,7 +1,6 @@
 # prerequisites
 
-Gradle version 5.x and above is supported for the plugin. 
-
+This plugin is compatible with Gradle 5.1 to 6.x (not compatible with Gradle 7.0+)
 
 # configuration
 
