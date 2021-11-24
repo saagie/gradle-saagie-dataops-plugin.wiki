@@ -15,6 +15,7 @@ saagie {
     server {
         url = <platform_url>
         login = <login>
+        realm = <realm>
         password = <password>
         proxyHost = <proxy_host>
         proxyPort = <proxy_port>
@@ -34,6 +35,10 @@ saagie {
 
 * **login** *(mandatory)*
     - The username used to login to Saagie UI.
+    - type: **string**
+
+* **realm** *(mandatory)*
+    - The realm used to login to Saagie UI.
     - type: **string**
 
 * **proxyHost** *(optional)*
