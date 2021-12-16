@@ -1,12 +1,20 @@
-# Create Pipeline
+# Create linear Pipeline
+
+>**NOTE**
+>
+>If your product's version of Saagie has been upgraded with `Graph Pipelines` major feature, we recommend that you use `projectsCreateGraphPipeline` instead of this task which is now deprecated.
+>Indeed you can still create linear pipelines with this new method, even if some form of graph is used.
+>
+>Otherwise, if you're still on not updated version, you can always use this task like before.
 
 This task allows you to create a new pipeline in the project
 
 The task can be launched with the command ```gradle projectsCreatePipeline```.
 
+
 ### Configuration
 
-The configuration object pipeline allows to create a pipeline in the project.
+The configuration object pipeline allows to create a linear pipeline in the project.
 
 #### Configuration object
 
@@ -26,8 +34,8 @@ saagie {
           isScheduled = <scheduled_true_false>
           cronScheduling = <cron_string>
           alerting {
-            emails= [<email1>,<email2>,...]
-            statusList= [<status1>,<status2>,...]
+            emails = [<email1>,<email2>,...]
+            statusList = [<status1>,<status2>,...]
           }
         }
      
@@ -72,7 +80,7 @@ saagie {
     - Pipeline's release note.
     - type: **string**
 
-* **jobs**
+* **jobs** *(mandatory)*
     - List of job ID's that constitute the pipeline. The execution order is sequential in the order of sequence of jobs ID's provided in the list. 
     - type: **array of string**
 

@@ -1,8 +1,8 @@
-# prerequisites
+# Prerequisites
 
 This plugin is compatible with Gradle 5.1 to 6.x (not compatible with Gradle 7.0+)
 
-# configuration
+# Configuration
 
 Setup the initial saagie server object with the required connection and authentication options to interact with saagie instance. 
 

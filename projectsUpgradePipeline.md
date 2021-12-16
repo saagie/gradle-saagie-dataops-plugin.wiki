@@ -1,12 +1,20 @@
-# Upgrade Pipeline
+# Upgrade linear Pipeline
 
-This task allows you to upgrade an existing pipeline in the project to a new version. 
+>**NOTE**
+>
+>If your product's version of Saagie has been upgraded with `Graph Pipelines` major feature, we recommend that you use `projectsUpgradeGraphPipeline` instead of this task which is now deprecated.
+>Indeed you can still add new version linear with this new method, even if some form of graph is used.
+>
+>Otherwise, if you're still on not updated version, you can always use this task like before.
+
+This task allows you to upgrade an existing linear pipeline in the project to a new version. 
 
 The task can be launched with the command ```gradle projectsUpdatePipeline```.
 
+
 ### Configuration
 
-The configuration object pipeline allows to upgrade a pipeline in the project.
+The configuration object pipeline allows to upgrade a linear pipeline in the project.
 
 #### Configuration object
 

@@ -19,19 +19,22 @@ saagie {
     project {
           name = <project_name>
           description = <project_description>
-          technologyByCategory = [ {
-            category= <Category for Processing>
-            technologyid = [<technology_id>,<technology_id>,<technology_id>]
-          },
-          {
-            category= <Category for Processing>
-            technologyid = [<technology_id>,<technology_id>,<technology_id>]
-          }
+          technologyByCategory = [
+              {
+                category = <Category for Processing>
+                technologyid = [<technology_id>,<technology_id>,<technology_id>]
+              }
+              {
+                category = <Category for Processing>
+                technologyid = [<technology_id>,<technology_id>,<technology_id>]
+              }
           ]
-        authorizedGroups = [ {
-           id='group id '
-           role = 'type of Authorization role'
-        } ]
+        authorizedGroups = [
+            {
+               id = 'group id'
+               role = 'type of Authorization role'
+            }
+        ]
 }
 ```
 
@@ -74,11 +77,21 @@ saagie {
     server {...}
 
     project {  
-          name = "My Project",
-          description = "my description",
-          technologyByCategory = {
-              [ { category = 'Extraction', technologyid=['e1a67e39-ede6-4845-85b7-9bc683cc928d',"7ed4289a-230b-4258-b586-d5466fcd4ec5"]}]
-          authorizedGroups = { [ { id = 'groupe-test', role='ROLE_PROJECT_VIEWER'} ] }        
+          name = "My Project"
+          description = "my description"
+          technologyByCategory = [
+            {
+                category = 'Extraction'
+                technologyid = ['e1a67e39-ede6-4845-85b7-9bc683cc928d',"7ed4289a-230b-4258-b586-d5466fcd4ec5"]
+            }
+          ]
+          authorizedGroups = [
+            { 
+                id = 'groupe-test'
+                role ='ROLE_PROJECT_VIEWER'
+            } 
+          ]
+    }
 }
 ```
 
