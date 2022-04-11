@@ -46,6 +46,7 @@ saagie {
   {
     "id": "b5b88998-a23d-4190-8215-701f382fabfc",
     "name": "Delphix Dump Last day Produciton Data to Sandbox",
+    "alias": "delphix_dump",
     "description": "",
     "countJobInstance": 0,
     "versions": [
@@ -72,6 +73,7 @@ saagie {
   {
     "id": "1f57b1ab-deed-4d1f-8f6e-f66e1c332a73",
     "name": "Anaytics",
+    "alias": "Anaytics",
     "description": "Analyze data from Data Lake",
     "countJobInstance": 4,
     "versions": [
@@ -110,6 +112,7 @@ saagie {
   {
     "id": "ee7dd106-2148-498d-8950-75acaa0009a3",
     "name": "Processign CustomerData",
+    "alias": "Processing_customer_Data",
     "description": "Analyze customer data",
     "countJobInstance": 10,
     "versions": [

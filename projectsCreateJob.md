@@ -21,17 +21,18 @@ saagie {
     }
 
     job {
-          name = <job_name>
-          description = <job_description>
-          category = <job_category>
-          technology = <technology_uid>
-          isScheduled = <scheduled_true_false>
-          cronScheduling = <cron_string>
-          alerting {
-            emails= [<email1>,<email2>,...]
-            statusList= [<status1>,<status2>,...]
-          }
+        name = <job_name>
+        alias = <job_alias>
+        description = <job_description>
+        category = <job_category>
+        technology = <technology_uid>
+        isScheduled = <scheduled_true_false>
+        cronScheduling = <cron_string>
+        alerting {
+        emails= [<email1>,<email2>,...]
+        statusList= [<status1>,<status2>,...]
         }
+    }
      
     jobVersion {
       commandLine= <command_line>
@@ -64,6 +65,10 @@ saagie {
     - type: **string**
     - default: Processing
     - accepted values: "Extraction, "Processing", "Smart App"
+
+* **alias**
+    - A job alias that will be created to be used in your other jobs, to be combined with `execution variables` in a pipeline. The only characters allowed for aliases are: alphanumeric and underscore. An alias must be unique by project. If not set, it will be generated using the name.
+    - type: **string**
 
 * **description**
     - Job's description.
@@ -127,6 +132,7 @@ saagie {
 
     job {
           name = "My Job"
+          alias = "My_alias_on_Job"
           description = "my description
           category = "Processing"
           technology = "13522063-c18b-4ecd-b61f-3bae1e0ad93c"

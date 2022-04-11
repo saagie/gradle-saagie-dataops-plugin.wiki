@@ -33,6 +33,8 @@ saagie {
           id = <pipeline_uid>
           name = <pipeline_name>
           description = <pipeline_description>
+          executionVariables = <pipeline_executionVariables>
+          hasExecutionVariablesEnabled = <pipeline_hasExecutionVariablesEnabled>
           isScheduled = <scheduled_true_false>
           cronScheduling = <cron_string>
           alerting {
@@ -80,9 +82,18 @@ saagie {
     - type: **string**
 
 * **name** 
-    - The name of the pipeline that will be created.
+    - The name of the pipeline that will be updated.
     - type: **string**
 
+* **executionVariables** 
+    - The execution variables of the pipeline that will be updated.
+    - type: **string**
+    - default: null
+
+* **hasExecutionVariablesEnabled** 
+    - Enable/disable using of execution variables in a pipeline.
+    - type: **boolean**
+    - default: false
 
 * **description**
     - Pipeline's description.
@@ -164,6 +175,8 @@ saagie {
       id = "5326b153-1366-4599-9906-e64eeb2929de"
       name = "My updated name"
       description = "new description
+      executionVariables = "total=7"
+      hasExecutionVariablesEnabled = true
       isScheduled = false
     }
      

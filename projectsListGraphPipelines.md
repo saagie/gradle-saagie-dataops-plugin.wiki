@@ -54,6 +54,8 @@ saagie {
     "id" : 5d0b75ad-ecbf-4699-b2ca-7b8a5983a8e8,
     "name" : "My alone Pipeline",
     "description" : "First Hello pipeline...",
+    "executionVariables" : "total=7\ntotal_months=hello",
+    "hasExecutionVariablesEnabled":true,
     "versions":[
       {
         "number":1,

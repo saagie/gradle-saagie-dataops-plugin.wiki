@@ -33,6 +33,8 @@ saagie {
     pipeline {
       name = <pipeline_name>
       description = <pipeline_description>
+      executionVariables = <pipeline_executionVariables>
+      hasExecutionVariablesEnabled = <pipeline_hasExecutionVariablesEnabled>
       isScheduled = <scheduled_true_false>
       cronScheduling = <cron_string>
       alerting {
@@ -82,6 +84,16 @@ saagie {
 * **description**
     - Pipeline's description.
     - type: **string**
+
+* **executionVariables**
+    - The execution variables of the pipeline that will be created. The variable format allowed is "key=value", each separated by a carriage return, allowed characters for key name are: alphanumeric and underscore.
+    - type: **string**
+    - default: null    
+
+* **hasExecutionVariablesEnabled**
+    - enable/disable using of execution variables in a pipeline
+    - type: **boolean**
+    - default: false
 
 * **isScheduled**
     - enable/disable scheduling on a pipeline
@@ -157,6 +169,8 @@ saagie {
     pipeline {
           name = "My DAG Pipeline"
           description = "my description
+          executionVariables = "total_months=12"
+          hasExecutionVariablesEnabled = true
           isScheduled = false
         }
      

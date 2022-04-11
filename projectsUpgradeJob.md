@@ -23,6 +23,7 @@ saagie {
     job {
           id = <job_uid>
           name = <job_name>
+          alias = <job_alias>
           description = <job_description>
           isScheduled = <scheduled_true_false>
           cronScheduling = <cron_string>
@@ -56,6 +57,10 @@ saagie {
 
 * **name** *(optional)*
     - The name of the job that will be updated.
+    - type: **string**
+
+* **alias** *(optional)*
+    - The alias of the job that will be updated.
     - type: **string**
 
 * **description** *(optional)*
